@@ -4,7 +4,7 @@ import streamlit as st # For UI
 
 st.set_page_config(page_title="EU261 Checker", page_icon="✈️", layout="centered") 
 
-try:
+try: # Error handeling
     from eligibility import AIRPORTS, RULES, check
 except RuntimeError as error:
     st.error(str(error))
