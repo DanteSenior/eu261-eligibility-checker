@@ -1,4 +1,3 @@
-<img width="452" height="422" alt="UserPersona" src="https://github.com/user-attachments/assets/3de9a2a0-5e1d-4128-9824-f67b665d1381" />
 # ✈️ EU261 Eligibility Checker
 
 **Live app:** https://eu261-eligibility-checker.streamlit.app/
