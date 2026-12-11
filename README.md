@@ -10,6 +10,20 @@ The issue is that passengers may not be aware of their eligibility and may apply
 
 An EU261 checker application will allow passengers to quickly see, for free, whether they are eligible for compensation, reducing ineligible claims, caseloads, and customer relations handling costs for the airline. Customers get a quick, clear answer without going through a claims management company.
 
+## Design Process
+
+### Ideation
+
+<img width="857" height="355" alt="Ideation" src="https://github.com/user-attachments/assets/31590b95-65f7-4bcd-9627-fc7da990729c" />
+
+### User Persona
+
+<img width="372" height="33" alt="UserPersona" src="https://github.com/user-attachments/assets/279c9ee5-5674-437b-860e-b8ce4e02a9a5" />
+
+### Initial Sketch
+
+### Figma Prototype
+
 ## Requirements Specification
 
 ### Functional Requirements
