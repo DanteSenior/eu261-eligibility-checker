@@ -87,16 +87,15 @@ eu261-eligibility-checker/
 ```bash
 git clone https://github.com/DanteSenior/eu261-eligibility-checker.git
 cd eu261-eligibility-checker
-pip install -r requirements.txt
+pip install streamlit
 streamlit run app.py
 ```
 
-The app will then open: http://localhost:8501.
+The app will then open at http://localhost:8501.
 
 First, run `python -m unittest -v` in the terminal to ensure the code runs in your local environment.
 
-### CI/CD
-- **CI:** GitHub Actions runs on every pull request and every push to main. A ruleset blocks merging unless the tests pass.
+### Deployment
 - **CD:** Streamlit Community Cloud redeploys automatically when main changes.
 
 ### How It Works
