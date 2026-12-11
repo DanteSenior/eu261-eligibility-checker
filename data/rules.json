@@ -1,0 +1,18 @@
+{
+  "delay_threshold_hours": 3,
+
+  "bands": [
+    { "max_km": 1500, "amount_eur": 250 },
+    { "max_km": 3500, "amount_eur": 400 },
+
+    { "max_km": null, "amount_eur": 600 }
+  ],
+  "is_extraordinary": {
+    "Technical fault": false,
+    "Crew shortage": false,
+    "Airline staff strike": false,
+    "Severe weather": true,
+    "Air traffic control strike": true,
+    "Security risk": true
+  }
+}
