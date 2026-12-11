@@ -79,7 +79,6 @@ eu261-eligibility-checker/
 │   └── test_eligibility.py
 ├── app.py
 ├── eligibility.py
-├── requirements.txt
 └── README.md
 ```
 
