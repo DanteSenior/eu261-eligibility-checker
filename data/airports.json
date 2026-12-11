@@ -4,7 +4,8 @@
   "AMS": { "name": "Amsterdam Schiphol", "coords": [52.311, 4.768], "eu": true },
   "MAD": { "name": "Madrid", "coords": [40.498, -3.568], "eu": true },
   "FCO": { "name": "Rome Fiumicino", "coords": [41.800, 12.239], "eu": true },
-
+  "LHR": { "name": "London Heathrow", "coords": [51.470, -0.454], "eu": false },
+  "MAN": { "name": "Manchester", "coords": [53.354, -2.275], "eu": false },
   "JFK": { "name": "New York JFK", "coords": [40.641, -73.778], "eu": false },
   "DXB": { "name": "Dubai", "coords": [25.253, 55.366], "eu": false }
 }
