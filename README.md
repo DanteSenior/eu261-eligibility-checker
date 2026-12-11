@@ -1,3 +1,4 @@
+<img width="452" height="422" alt="UserPersona" src="https://github.com/user-attachments/assets/3de9a2a0-5e1d-4128-9824-f67b665d1381" />
 # ✈️ EU261 Eligibility Checker
 
 **Live app:** https://eu261-eligibility-checker.streamlit.app/
@@ -18,11 +19,15 @@ An EU261 checker application will allow passengers to quickly see, for free, whe
 
 ### User Persona
 
-<img width="372" height="33" alt="UserPersona" src="https://github.com/user-attachments/assets/279c9ee5-5674-437b-860e-b8ce4e02a9a5" />
+<img width="452" height="422" alt="UserPersona" src="https://github.com/user-attachments/assets/0de4c554-3c87-46da-9d83-456315e67dd7" />
 
 ### Initial Sketch
 
+<img width="4032" height="3024" alt="Whiteboard Drawing" src="https://github.com/user-attachments/assets/35f860d9-5f7f-4748-a664-7a4e0ba6d739" />
+
 ### Figma Prototype
+
+<img width="769" height="476" alt="Hi-Fi Prototype " src="https://github.com/user-attachments/assets/63e61bcc-5af5-43b0-ad4d-21f8e7ef4709" />
 
 ## Requirements Specification
 
@@ -46,7 +51,9 @@ An EU261 checker application will allow passengers to quickly see, for free, whe
 
 ## User Documentation
 
-Open the application via https://eu261-eligibility-checker.streamlit.app/. Then submit your arrival and departure airports, and select whether the airline is within the EU (e.g., Air France). Enter how late, in hours, the flight arrived and enter the reason provided by the airline for the delay. Finally, tap **"Check eligibility"**, and the app will return an answer.
+Open the application via https://eu261-eligibility-checker.streamlit.app/. Then submit your arrival and departure airports, and select whether the airline is within the EU (e.g., Air France). Enter how late the flight arrived (in hours) and the reason the airline provided for the delay. Finally, tap **"Check eligibility"**, and the app will return an answer.
+
+<img width="325" height="465" alt="Application" src="https://github.com/user-attachments/assets/6e83a333-efcd-4f9f-ab8b-9bf6c382b653" />
 
 ### Understand Your Results
 
